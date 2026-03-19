@@ -1,16 +1,72 @@
-## Hi there 👋
+## 👋 Hi, I'm Alfonso 
 
-<!--
-**APPFRO-00/APPFRO-00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=EdoardoBuono&color=blue)
+![GitHub followers](https://img.shields.io/github/followers/EdoardoBuono?style=social)
+![GitHub stars](https://img.shields.io/github/stars/EdoardoBuono?style=social)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+🎯 Passionate about **Data Analysis, Data Engineering, and Business Intelligence**  
+📊 Focused on transforming raw data into **meaningful insights and impactful visualizations**  
+🧠 Strong interest in **data-driven decision making** and performance analysis  
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-Database-CC2927?logo=microsoftsqlserver&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-Pipeline-orange)
+![Data Modeling](https://img.shields.io/badge/Data%20Modeling-Star%20Schema-green)
+
+---
+
+## 📊 What I Do
+
+- 🔍 Data Cleaning & Transformation (ETL processes)  
+- 📈 Data Analysis & Statistical Insights  
+- 🧱 Data Modeling (Star Schema, relational databases)  
+- 📊 Dashboard Development with Power BI  
+- 🧠 Turning complex datasets into clear business insights  
+
+---
+
+## 🏎️ Featured Project
+
+### Formula 1 Performance Analysis (2014–2025)
+
+- Analysis of Hybrid Era vs Ground Effect Era  
+- Driver & Team performance comparison  
+- ETL pipeline built with Python & Pandas  
+- Interactive dashboards in Power BI  
+- Advanced data modeling (Star Schema)  
+
+👉 Check it out in my repositories!
+
+---
+
+## 📫 Contact Me
+
+📧 Email: pierfro00@outlook.it  
+💼 LinkedIn: www.linkedin.com/in/alfonso-pietro-paolo-frontera-83a45a246  
+
+---
+
+## 🎯 Goals
+
+- 📊 Grow as a **Data Analyst / BI Developer**  
+- 🚀 Work on real-world, data-driven projects  
+- 🧠 Continuously improve technical and analytical skills  
+
+---
+
+## ⚡ Fun Fact
+
+I love combining **data and sports analytics** to uncover hidden performance insights 🏎️⚽🏀📊
+
+---
