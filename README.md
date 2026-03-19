@@ -1,8 +1,8 @@
-## 👋 Hi, I'm Alfonso 
+# 👋 Hi, I'm Alfonso Pietro Paolo Frontera
 
-![Profile Views](https://komarev.com/ghpvc/?username=EdoardoBuono&color=blue)
-![GitHub followers](https://img.shields.io/github/followers/EdoardoBuono?style=social)
-![GitHub stars](https://img.shields.io/github/stars/EdoardoBuono?style=social)
+![Profile Views](https://komarev.com/ghpvc/?username=APPFRO-00&color=blue)
+![GitHub followers](https://img.shields.io/github/followers/APPFRO-00?style=social)
+![GitHub stars](https://img.shields.io/github/stars/APPFRO-00?style=social)
 
 ---
 
@@ -47,6 +47,14 @@
 - Advanced data modeling (Star Schema)  
 
 👉 Check it out in my repositories!
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=APPFRO-00&show_icons=true&theme=default)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=APPFRO-00&layout=compact)
 
 ---
 
